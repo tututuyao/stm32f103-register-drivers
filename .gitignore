@@ -1,0 +1,25 @@
+# Keil MDK 编译产物
+Objects/
+Listings/
+DebugConfig/
+build/
+*.uvguix.*
+*.crf
+*.o
+*.d
+*.axf
+*.htm
+*.lnp
+*.dep
+*.map
+*.lst
+*.build_log.htm
+
+# 归档与个人文档
+archive/
+doc/*.docx
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store

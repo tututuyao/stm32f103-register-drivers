@@ -1,0 +1,40 @@
+#ifndef __DHT11_H
+#define __DHT11_H
+#include "stm32f10x.h"                  // Device header
+#include "delay.h"
+ 
+/*****************???????******************
+				    STM32
+ * ??			:	DHT11???????h??                   
+ * ??			:   V1.0
+ * ??			:   2024.8.4
+ * MCU			:	STM32F103C8T6
+ * ??			:	???							
+ * BILIBILI	    :	???????
+ * CSDN			:	???????
+ * ??			:	??
+**********************BEGIN***********************
+/***************????????****************/
+//DHT11?????
+#define DHT11_GPIO_PORT  GPIOA
+#define DHT11_GPIO_PIN   GPIO_Pin_6
+#define DHT11_GPIO_CLK   RCC_APB2Periph_GPIOA
+/*********************END**********************/
+ 
+//??????
+#define OUT 1
+#define IN  0
+ 
+//??DHT11????????
+#define DHT11_Low  GPIO_ResetBits(DHT11_GPIO_PORT,DHT11_GPIO_PIN)
+#define DHT11_High GPIO_SetBits(DHT11_GPIO_PORT,DHT11_GPIO_PIN)
+ 
+u8 DHT11_Init(void);//???DHT11
+u8 DHT11_Read_Data(u8 *temp,u8 *humi);//???????
+u8 DHT11_Read_Byte(void);//?????????
+u8 DHT11_Read_Bit(void);//???????
+void DHT11_Mode(u8 mode);//DHT11????????
+u8 DHT11_Check(void);//??DHT11
+void DHT11_Rst(void);//??DHT11   
+ 
+#endif
